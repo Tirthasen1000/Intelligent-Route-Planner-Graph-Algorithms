@@ -1,0 +1,18 @@
+
+====================================
+INTELLIGENT ROUTE SUMMARY
+====================================
+
+Source      : A
+Destination : F
+
+Shortest Path:
+A -> B -> D -> E -> F
+
+Total Distance:
+14 km
+
+Status:
+Route Optimized Successfully
+
+====================================
